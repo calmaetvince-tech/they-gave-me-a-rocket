@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><title>HEAT / New Halden</title>
+<style>
+body{margin:0;overflow:hidden;background:#081323;color:white;font: bold 16px monospace;letter-spacing:2px;text-shadow:0 2px 6px #000}
+header,aside,footer,b,section{position:absolute;pointer-events:none}
+header{left:3%;top:5%;font:italic 900 34px Arial;letter-spacing:-1px}small{font:13px monospace;letter-spacing:4px;color:#91deff}
+aside{right:3%;top:5%;text-align:right;color:#ffb257;font-size:26px}
+footer{bottom:5%;left:3%;border-left:5px solid #65f8e6;background:#071527cf;padding:14px}
+b,section{left:50%;top:50%;transform:translate(-50%,-50%)}b{font:28px Arial}section{font:900 60px Arial;color:#ff7444}
+header{display:flex;align-items:center;gap:22px;letter-spacing:1px}header small{border-left:1px solid #6c889a;padding-left:18px}.clean header,.clean aside,.clean footer,.clean b{display:none}#edge{position:fixed;inset:0;pointer-events:none}.clean #edge{display:none}section{z-index:3;letter-spacing:9px;color:#ffb257}
+#health{width:200px;height:9px;background:#071527;margin-top:8px;position:relative}#health i{display:block;height:100%}#health:before{content:'HP';position:absolute;right:105%;top:-4px;color:#91deff;font-size:14px}
+</style><div id="edge"></div><header>HEAT<small>NEW HALDEN &nbsp; / &nbsp; 01:47</small></header><aside><span></span><div id="health"><i></i></div></aside><footer></footer><b>+</b><section></section><input type=file hidden accept=".json"><div id="loading" style="position:fixed;inset:0;display:grid;place-items:center;background:#081323;color:#a6eafa">HEAT &nbsp; / &nbsp; LOADING NEW HALDEN</div><script type=module src="/main.js"></script>
+<style>
+#showCredits,#credits button{font:700 13px monospace;letter-spacing:2px;color:#a6eafa;background:#071527ea;border:1px solid #477489;padding:11px 16px;cursor:pointer}
+#showCredits{position:fixed;bottom:5%;right:3%;z-index:4;border-left:3px solid #65f8e6}
+#showCredits:hover,#credits button:hover{color:white;border-color:#65f8e6}
+#credits{width:min(770px,84vw);padding:0;background:#071527f7;color:#e3eff7;border:1px solid #38627a;border-top:3px solid #65f8e6;text-shadow:none}
+#credits::backdrop{background:#020811b8}
+#credits div{display:flex;align-items:center;justify-content:space-between;padding:18px 26px}
+#credits h2{margin:0;font:900 italic 25px Arial;letter-spacing:1px}
+#credits article{max-height:58vh;overflow:auto;scrollbar-color:#529697 #0a1e32;padding:0 26px;outline-offset:-3px}
+#credits p{white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:0;font:14px/1.6 monospace;padding:17px 0;margin:0;border-top:1px solid #254358}
+#credits div:last-child{color:#ffb257;background:#0d2438;font-size:13px;letter-spacing:1px}
+</style>
+<button id="showCredits" hidden>CREDITS</button>
+<dialog id="credits" aria-labelledby="creditsTitle">
+<div><h2 id="creditsTitle">HEAT &nbsp; / &nbsp; CREDITS</h2><button aria-label="Close credits">ESC &nbsp; ×</button></div>
+<article tabindex="0" aria-label="Model credits">Loading credits…</article>
+<div>Built with Codex + GPT-6.3 Astra</div>
+</dialog>
