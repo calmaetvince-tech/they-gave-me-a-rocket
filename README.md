@@ -2,6 +2,8 @@
 
 A first-person destruction game in a rainy neon city. It runs in the browser.
 
+**Made in about 50 hours, for OpenAI's 72-hour GPT-6.3 Astra challenge.**
+
 **[Play it on itch.io](https://stickmanstartup.itch.io/they-gave-me-a-rocket)** · [Watch the 30-second trailer](https://www.youtube.com/watch?v=T4fu7Lsm0eE) · [See it in the gallery](https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-d4585be8136533e894153585c5126cc1951884f2)
 
 <img src="images/gallery-first.png" width="100%" alt="The gallery sorted by most liked: They Gave Me a Rocket is first with 44 likes">
@@ -26,7 +28,7 @@ You need a computer with a mouse and keyboard. The first load takes about a minu
 
 ## How it was made
 
-It took about 50 hours over one weekend, from the first idea to the submission, and 16 versions.
+The challenge gave everyone 72 hours, from Friday to Monday. I used about 50 of them, from the first idea to the submission, and went through 16 versions.
 
 I came up with the idea, directed it, chose the 3D models and checked every version. **I didn't write the code. Codex with GPT-6.3 Astra wrote it.** Claude helped me write the instructions and check each version, and it edited the trailer.
 
